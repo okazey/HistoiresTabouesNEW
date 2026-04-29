@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 04
+Samory Touré : pourquoi la France a décidé de le détruire
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of Samory Touré in full Almami regalia, turban and embroidered robes, piercing authoritative gaze, royal dignity, cracked black and white archival photograph, dramatic side lighting, no text --ar 16:9
+
+PROMPT 02
+wide aerial view of the Conference of Berlin 1884, European diplomats gathered around a large map of Africa, imperial setting with chandeliers, political power composition, vintage engraving style, black and white --ar 16:9
+
+PROMPT 03
+close-up of hands dividing a map of Africa with rulers and pens, colonial borders being drawn, cold bureaucratic violence, overhead documentation photography, black and white, aged paper texture --ar 16:9
+
+PROMPT 04
+panoramic view of West African gold mines in the Bouré region, workers extracting gold from rivers, lush landscape, the hidden economic motivation, vintage ethnographic photography, black and white --ar 16:9
+
+PROMPT 05
+portrait of Colonel Louis Archinard in dress uniform with medals, stern military face, colonial ambition in his eyes, formal portrait studio setting, 1890s military photography, black and white --ar 16:9
+
+PROMPT 06
+wide shot of a French colonial column marching through African savanna, soldiers, porters, artillery pieces, long line stretching to the horizon, dusty conditions, vintage military photograph, black and white --ar 16:9
+
+PROMPT 07
+extreme close-up of a Mandinka forge workshop, glowing metal being hammered into a rifle barrel, master craftsman's skilled hands, fire and sparks, dramatic warm lighting, black and white with warm undertones --ar 16:9
+
+PROMPT 08
+comparison split image showing a French factory-made rifle on top and an African hand-forged replica below, museum documentation style, detailed craftsmanship visible, black and white, clinical lighting --ar 16:9
+
+PROMPT 09
+wide shot of Samory Touré's court in session, the Almami seated on a raised platform, advisors and warriors around him, diplomatic proceedings, reconstructed historical scene, black and white, formal composition --ar 16:9
+
+PROMPT 10
+portrait of a British arms dealer in Sierra Leone, colonial merchant with crates of rifles, secretive expression, port warehouse setting, Victorian-era commercial photography, black and white --ar 16:9
+
+PROMPT 11
+dramatic close-up of a French colonial propaganda poster depicting Samory as a savage tyrant, exaggerated caricature, contrasted with a dignified photographic portrait beside it, diptych composition, black and white --ar 16:9
+
+PROMPT 12
+wide shot of a colonial school classroom in French West Africa, African children at wooden desks, French teacher at blackboard with colonial history lesson, indoctrination scene, vintage documentary, black and white --ar 16:9
+
+PROMPT 13
+extreme close-up of a colonial textbook page showing a biased description of Samory, highlighted text visible, worn book on a student's desk, documentation photography, black and white --ar 16:9
+
+PROMPT 14
+panoramic view of the CFAO (Compagnie Française de l'Afrique Occidentale) trading post in West Africa, European commercial building surrounded by African landscape, economic colonialism, vintage photograph, black and white --ar 16:9
+
+PROMPT 15
+close-up of diplomatic correspondence between Samory Touré and British officials, ornate Arabic and French text, official seals, displayed under museum glass, archival documentation, black and white --ar 16:9
+
+PROMPT 16
+wide shot of a burned West African village after French scorched earth campaign, blackened ruins, abandoned possessions, stark devastation, war documentary photography, black and white, heavy grain --ar 16:9
+
+PROMPT 17
+portrait of Samory Touré as military strategist, seated before a terrain model made of sand and stones, planning troop movements, intellectual leadership, reconstructed historical photograph, black and white --ar 16:9
+
+PROMPT 18
+extreme close-up of gold dust being weighed on a traditional African balance scale, the treasure that motivated the conquest, rich texture and detail, still life photography, black and white --ar 16:9
+
+PROMPT 19
+wide map composition showing the AOF (Afrique Occidentale Française) with Samory's territory marked as the gap, strategic military cartography, colonial planning document, black and white, vintage map style --ar 16:9
+
+PROMPT 20
+portrait of Lord Salisbury British Prime Minister, Victorian formal portrait, representing the Anglo-French diplomatic game over Africa, official state photography, black and white --ar 16:9
+
+PROMPT 21
+dramatic scene of secret negotiations between a French officer and a local chief, lamplight in a tent, betrayal being arranged, tension and scheming, cinematic noir composition, black and white --ar 16:9
+
+PROMPT 22
+close-up of Sékou Touré president of Guinea at a podium, passionate speech about independence and Samory's legacy, 1960s political photography, black and white, powerful oratory moment --ar 16:9
+
+PROMPT 23
+wide shot of massive crowds in Conakry 1968 receiving Samory's remains from Gabon, national mourning and celebration, sea of people, aerial view, documentary photography, black and white --ar 16:9
+
+PROMPT 24
+extreme close-up of Yves Person's three-volume work on Samory, thick academic books, opened to a key passage, library desk setting, scholarly atmosphere, black and white --ar 16:9
+
+PROMPT 25
+portrait of a modern Guinean student reading about Samory Touré, pride and discovery on their face, school library setting, contemporary documentary photography in black and white --ar 16:9
+
+PROMPT 26
+wide atmospheric shot of the ruins of Samory's capital Bissandougou, overgrown with vegetation, historical memory being reclaimed by nature, melancholic beauty, black and white landscape --ar 16:9
+
+PROMPT 27
+close-up of a French colonial medal "Campagnes du Soudan" with African campaign ribbons, military decoration for destroying Samory's empire, ironic trophy, black and white still life --ar 16:9
+
+PROMPT 28
+extreme close-up of an old African elder's face in Guinea, descendant of Samory's warriors, lines of history carved into skin, profound dignity, portrait photography, black and white, natural light --ar 16:9
+
+PROMPT 29
+dramatic wide shot of the Niger River at sunset, the natural boundary that Samory was forced to cede, majestic African landscape, timeless composition, high contrast black and white --ar 16:9
+
+PROMPT 30
+final image, Samory Touré's face emerging from darkness into light, symbolic resurrection of memory, extreme close-up transitioning from shadow to illumination, powerful metaphor, black and white, cinematic --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 04
+=================================================================

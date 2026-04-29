@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 03
+La capture de Samory Touré : la trahison qui a changé l'histoire
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of Samory Touré, elderly West African emperor with white beard, intense determined eyes, wearing traditional Mandinka royal robes and turban, cracked black and white archival photograph, dramatic chiaroscuro lighting, no text --ar 16:9
+
+PROMPT 02
+wide shot of a vast Mandinka empire army marching across West African savanna, thousands of warriors with rifles, cavalry on horseback, dust clouds rising, panoramic vintage photograph, black and white, heavy grain texture --ar 16:9
+
+PROMPT 03
+close-up of African blacksmiths forging rifle copies in a traditional workshop, sparks flying from the anvil, detailed metalwork, firelight illumination, historical documentary photography, black and white, warm undertones --ar 16:9
+
+PROMPT 04
+portrait of Captain Henri Gouraud in French colonial military uniform, young ambitious officer, holding a map, tropical forest camp in background, formal military photograph style 1890s, black and white, slight deterioration --ar 16:9
+
+PROMPT 05
+wide establishing shot of the dense tropical forest at Guélémou Guinea, morning mist weaving through massive trees, a narrow path barely visible, ominous atmosphere suggesting ambush, black and white landscape, vintage --ar 16:9
+
+PROMPT 06
+extreme close-up of Samory Touré's hands in chains, aged and weathered, iron shackles on dark skin, dramatic harsh lighting, symbolic composition, cracked black and white photograph, emulsion damage --ar 16:9
+
+PROMPT 07
+dramatic scene of French colonial soldiers emerging from dense forest at dawn, rifles aimed forward, surprise attack formation, motion blur, war photography style 1890s, heavily damaged black and white print --ar 16:9
+
+PROMPT 08
+portrait of a Mandinka warrior in traditional battle dress with rifle, proud defiant stance, savanna grassland behind him, full body shot, ethnographic photography style 1890s, black and white, sepia toning --ar 16:9
+
+PROMPT 09
+overhead map-style view of West Africa showing the Wassoulou Empire territory, rivers and mountains, military routes marked, colonial cartography style, aged parchment effect, black and white engraving aesthetic --ar 16:9
+
+PROMPT 10
+close-up of a traditional Mandinka diplomatic letter with Arabic calligraphy, wax seal, on a wooden table, candlelight, archival document photography, black and white, aged paper texture --ar 16:9
+
+PROMPT 11
+wide shot of a burned and abandoned West African village, scorched earth policy aftermath, smoke rising from ruins, desolate landscape, war documentary photography, black and white, heavy atmospheric haze --ar 16:9
+
+PROMPT 12
+extreme close-up of betrayal scene, an African guide whispering to a French officer, secretive body language, forest setting at night, torch light creating dramatic shadows, black and white, grain texture --ar 16:9
+
+PROMPT 13
+portrait of Samory Touré seated in captivity, dignified bearing despite chains, wearing simple white robes, harsh institutional setting, colonial prisoner photograph, black and white, clinical documentation style --ar 16:9
+
+PROMPT 14
+wide shot of a colonial transport ship on the Atlantic Ocean, heading south toward Gabon, lonely vessel on vast waters, stormy sky, vintage maritime photograph, black and white, weathered print --ar 16:9
+
+PROMPT 15
+extreme close-up of the small town of Ndjolé Gabon in 1899, dense equatorial forest surrounding simple colonial buildings, oppressive atmosphere of exile, vintage photograph, black and white, tropical humidity damage --ar 16:9
+
+PROMPT 16
+portrait of young Samory Touré as a warrior in his 30s, powerful build, traditional warrior attire, holding a sword, confident commanding gaze, reconstructed historical portrait, black and white, vintage studio style --ar 16:9
+
+PROMPT 17
+close-up of a French colonial newspaper headline announcing the capture of Samory, dramatic typography, illustrations of the event, period printing style, yellowed paper texture, black and white --ar 16:9
+
+PROMPT 18
+wide shot of Mandinka cavalry charging across open savanna, horses at full gallop, dust clouds, dramatic action photography, vintage war illustration style, black and white, motion and energy --ar 16:9
+
+PROMPT 19
+extreme close-up of an old reproduction rifle made by Mandinka blacksmiths, detailed metalwork showing hand-forging marks, lying on leather cloth, museum documentation photography, black and white --ar 16:9
+
+PROMPT 20
+portrait of a French colonial governor at his desk in Saint-Louis Senegal, calculating expression, maps and documents spread before him, ornate office, official portrait photography 1890s, black and white --ar 16:9
+
+PROMPT 21
+wide atmospheric shot of Samory's last camp at Guélémou, small clearing in dense forest, simple shelters, a fire still smoldering, abandoned after the capture, eerie stillness, black and white --ar 16:9
+
+PROMPT 22
+close-up of a Guinean banknote featuring Samory Touré's portrait, modern currency but photographed in black and white, symbol of rehabilitation and national hero status, documentary still life --ar 16:9
+
+PROMPT 23
+extreme close-up of an elderly griot musician in Guinea, traditional robes, playing the kora, eyes closed in concentration, keeper of Samory's oral history, portrait photography, black and white, natural light --ar 16:9
+
+PROMPT 24
+wide shot of a colonial military parade in Dakar showing Samory being marched as a prisoner, crowds watching, French flags, humiliation scene, reconstructed historical photograph, black and white --ar 16:9
+
+PROMPT 25
+portrait of an African mother holding her child, fleeing through savanna during Samory's wars, exhaustion and fear in her eyes, refugee crisis composition, documentary photography, black and white, emotional realism --ar 16:9
+
+PROMPT 26
+close-up of Samory Touré's grave marker in Conakry Guinea, simple memorial stone, flowers and offerings placed by visitors, respectful documentation, black and white photography, soft natural light --ar 16:9
+
+PROMPT 27
+dramatic composition of French artillery being positioned against an African fortification, soldiers laboring in heat, colonial warfare scene, wide angle, vintage military photograph, black and white, dusty atmosphere --ar 16:9
+
+PROMPT 28
+extreme close-up of an old book, Yves Person's Samori volumes, thick scholarly tomes, library setting, academic research photography, black and white, intellectual gravity --ar 16:9
+
+PROMPT 29
+split composition showing Samory as a young warrior-emperor on the left and as an elderly prisoner on the right, the arc of a life of resistance, crack dividing the image, black and white diptych --ar 16:9
+
+PROMPT 30
+final image, silhouette of a lone figure standing on a hilltop in West African savanna at sunset, arms raised, symbolizing unbroken spirit, dramatic sky, converted to high contrast black and white, cinematic widescreen --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 03
+=================================================================

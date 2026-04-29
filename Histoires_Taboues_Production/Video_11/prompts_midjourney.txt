@@ -1,0 +1,70 @@
+PROMPTS MIDJOURNEY — VIDEO 11
+Madagascar : la répression coloniale la plus violente
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up of a Malagasy insurgent's face, fear and determination mixed, forest background, 1947 rebellion, cracked black and white archival photograph, dramatic natural lighting --ar 16:9
+PROMPT 02
+wide aerial view of dense Madagascar rainforest, impenetrable canopy hiding rebel camps below, military aircraft shadow visible, landscape photography, black and white --ar 16:9
+PROMPT 03
+close-up of Malagasy villagers with makeshift weapons, spears and machetes, desperate rebellion, documentary photography 1940s, black and white, grain texture --ar 16:9
+PROMPT 04
+portrait of the three MDRM deputies Raseta Ravoahangy Rabemananjara in suits, dignified political leaders, formal group portrait, 1946, black and white --ar 16:9
+PROMPT 05
+wide shot of French colonial troops disembarking from ships at a Madagascar port, 18000 soldiers arriving, massive military deployment, vintage military photography, black and white --ar 16:9
+PROMPT 06
+extreme close-up of a French military aircraft in flight over Madagascar forest, ominous low angle, the instrument of aerial terror, aviation photography, black and white --ar 16:9
+PROMPT 07
+dramatic silhouette of a body falling from an aircraft against cloudy sky, the corvée de bois aérienne, horrifying historical reality, abstract dark composition, black and white --ar 16:9
+PROMPT 08
+wide shot of a burning Malagasy village, traditional houses in flames, military vehicles nearby, colonial destruction, war photography, black and white --ar 16:9
+PROMPT 09
+close-up of a Malagasy woman screaming in grief, holding a child, displacement and terror, refugee crisis, documentary photography, black and white, raw emotion --ar 16:9
+PROMPT 10
+portrait of a French colonial military commander in Madagascar, cold calculating expression, tropical uniform, headquarters office, official military portrait, black and white --ar 16:9
+PROMPT 11
+extreme close-up of hands bound with rope, Malagasy prisoner, harsh shadows, captivity and torture implied, documentary photography, black and white --ar 16:9
+PROMPT 12
+wide panoramic view of the eastern Madagascar coast, beautiful tropical landscape hiding mass graves, ironic paradise, landscape photography, black and white --ar 16:9
+PROMPT 13
+close-up of a courtroom in Antananarivo during the MDRM trial, French judges, accused deputies, political theater, judicial photography, black and white --ar 16:9
+PROMPT 14
+portrait of Malagasy rebels in the forest maquis, thin faces, simple weapons, courage against impossible odds, group documentary photography, black and white --ar 16:9
+PROMPT 15
+extreme close-up of a missionary's handwritten report documenting torture, detailed accounts in French, moral witness, document photography, black and white --ar 16:9
+PROMPT 16
+wide shot of French military column advancing through Madagascar countryside, armored vehicles on dirt roads, colonial military power, vintage photography, black and white --ar 16:9
+PROMPT 17
+close-up of a mass grave site in Madagascar forest, disturbed earth, the hidden dead, forensic landscape, black and white, haunting atmosphere --ar 16:9
+PROMPT 18
+portrait of Jacques Rabemananjara as a poet and political leader, intellectual grace, literary portrait, 1940s, black and white --ar 16:9
+PROMPT 19
+wide establishing shot of Moramanga town in 1947, the epicenter of the insurrection, colonial architecture, quiet tension, vintage town photography, black and white --ar 16:9
+PROMPT 20
+extreme close-up of a number comparison: 11,000 official vs 89,000 real, the mathematics of denial, conceptual typography, stark black and white --ar 16:9
+PROMPT 21
+close-up of Malagasy independence day celebration 1960, crowd waving flags, freedom born from blood, contrasting joy with memory of sacrifice, documentary photography, black and white --ar 16:9
+PROMPT 22
+portrait of a modern Malagasy elder, survivor descendant, wrinkled face carrying generational trauma, village setting, contemporary portrait in black and white --ar 16:9
+PROMPT 23
+wide shot of the March 29 memorial ceremony in Antananarivo, national commemoration, officials and citizens gathered, solemn atmosphere, documentary photography, black and white --ar 16:9
+PROMPT 24
+extreme close-up of a Malagasy child's face looking up at the sky with terror, the psychological horror of the corvée de bois aérienne, emotional portrait, black and white --ar 16:9
+PROMPT 25
+close-up of French Foreign Legion soldiers in tropical gear in Madagascar, hardened faces, colonial enforcement, military group photography, black and white --ar 16:9
+PROMPT 26
+wide shot of Madagascar's unique baobab landscape at dusk, timeless island beauty contrasted with violent history, landscape photography, black and white --ar 16:9
+PROMPT 27
+portrait of a French Protestant missionary who witnessed and documented the atrocities, moral courage in his expression, tropical mission setting, black and white --ar 16:9
+PROMPT 28
+extreme close-up of an old photograph showing destroyed villages, evidence of systematic repression, archival evidence photography, cracked and faded, black and white --ar 16:9
+PROMPT 29
+close-up of the French National Assembly in 1948, the moment the Malagasy deputies' immunity was lifted, institutional betrayal, political photography, black and white --ar 16:9
+PROMPT 30
+final image, the island of Madagascar seen from space/high altitude, isolated in the Indian Ocean, alone with its wounds, planetary perspective, powerful minimalism, black and white --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 11
+=================================================================

@@ -1,0 +1,23 @@
+PROMPTS MIDJOURNEY — VIDEO 17
+Le massacre de Sharpeville : quand la police tire dans le dos
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up of a Black South African face frozen in terror, mouth open in scream, Sharpeville 1960, cracked black and white archival photograph, raw emotional intensity --ar 16:9
+PROMPT 02
+wide shot of thousands of peaceful Black protesters gathered outside Sharpeville police station, calm crowd, singing, pass books held up, documentary photography 1960, black and white --ar 16:9
+PROMPT 03
+close-up of a dompas (pass book), small identity document, the instrument of daily oppression under apartheid, still life on rough surface, black and white --ar 16:9
+PROMPT 04
+portrait of Robert Sobukwe, PAC founder, intellectual determination, university professor turned revolutionary, formal portrait, black and white --ar 16:9
+PROMPT 05
+wide shot of police with rifles positioned behind Saracen armored vehicles at Sharpeville, military posture against civilians, tension building, military photography, black and white --ar 16:9
+PROMPT 06-15
+[Variations: police firing, crowd fleeing, bodies on ground, back wounds visible, Ian Berry photographing, ambulances arriving, international headlines, UN Security Council, protests worldwide, Mandela decision for armed struggle — black and white --ar 16:9]
+PROMPT 16-25
+[Variations: Sobukwe on Robben Island, ANC banned, pass burning ceremonies, Truth and Reconciliation Commission, Desmond Tutu, modern Sharpeville memorial, March 21 international day, apartheid signs, township life, Nelson Mandela — black and white --ar 16:9]
+PROMPT 26-30
+[Variations: survivors testifying, children of victims, bullet marks on walls, South African flag raised 1994, final image — silhouettes of 69 figures standing in light — black and white --ar 16:9]
+=================================================================
+FIN DES PROMPTS — VIDEO 17
+=================================================================

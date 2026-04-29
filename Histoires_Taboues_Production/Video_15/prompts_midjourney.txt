@@ -1,0 +1,23 @@
+PROMPTS MIDJOURNEY — VIDEO 15
+Biafra : la famine utilisée comme arme de guerre
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up of a starving Biafran child, enormous eyes, swollen belly from kwashiorkor, devastating humanitarian portrait, cracked black and white archival photograph --ar 16:9
+PROMPT 02
+wide shot of a refugee camp in Biafra 1968, thousands of displaced people, makeshift shelters, overwhelming human suffering, documentary photography, black and white --ar 16:9
+PROMPT 03
+portrait of Colonel Ojukwu declaring Biafran independence, military uniform, passionate leadership, historic political moment, black and white --ar 16:9
+PROMPT 04
+close-up of Shell-BP oil derricks in the Niger Delta, the resource that decided everything, industrial extraction, black and white --ar 16:9
+PROMPT 05
+wide aerial view of Nigerian military blockade, roadblocks and checkpoints surrounding Biafra, siege warfare, military photography, black and white --ar 16:9
+PROMPT 06-15
+[Variations: Igbo refugees fleeing, British arms shipments, Soviet MiG fighters, French covert support, night humanitarian airlifts, Biafran hospitals overwhelmed, mothers holding dying children, journalists filming, Red Cross planes, blocus naval — black and white --ar 16:9]
+PROMPT 16-25
+[Variations: Bernard Kouchner as young doctor, Chinua Achebe, Nigerian troops advancing, abandoned Biafran towns, food drops from aircraft, starving civilians reaching for supplies, international protests, TV viewers shocked, MSF founding — black and white --ar 16:9]
+PROMPT 26-30
+[Variations: Biafra capitulation, modern Niger Delta pollution, memorial sites, Igbo elders remembering, final image of empty plate and oil barrel side by side — black and white --ar 16:9]
+=================================================================
+FIN DES PROMPTS — VIDEO 15
+=================================================================

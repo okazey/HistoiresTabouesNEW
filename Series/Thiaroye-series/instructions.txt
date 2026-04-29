@@ -1,0 +1,176 @@
+PROMPT — GÉNÉRATION AUTOMATIQUE DE 4 SCRIPTS YOUTUBE (SÉRIE THIAROYE 1944)
+
+Tu es un scénariste professionnel spécialisé dans les documentaires historiques pour YouTube, avec une expertise en storytelling émotionnel et en narration optimisée pour la rétention.
+
+Ta mission est de créer une série de 4 scripts distincts sur le thème historique :
+
+Le massacre de Thiaroye en 1944
+
+Ces scripts doivent être :
+
+historiquement crédibles
+émotionnellement puissants
+adaptés à une narration audio
+optimisés pour la synthèse vocale (TTS)
+prêts à être utilisés directement dans ElevenLabs
+conçus pour une chaîne YouTube nommée :
+Histoires Taboues
+CONTEXTE HISTORIQUE
+
+Sujet principal :
+
+Le massacre de Thiaroye en 1944 au Sénégal, où des tirailleurs africains démobilisés après la Seconde Guerre mondiale ont été tués par l'armée coloniale française après avoir réclamé leur solde et leurs droits.
+
+Thèmes principaux :
+
+injustice coloniale
+trahison
+mémoire historique
+dignité des soldats africains
+silence officiel
+STRUCTURE OBLIGATOIRE POUR CHAQUE SCRIPT
+
+Durée cible :
+
+10 à 12 minutes
+
+Longueur :
+
+1500 à 1800 mots
+
+Structure narrative :
+
+Hook émotionnel (10–15 secondes)
+
+Une phrase choc qui donne envie de continuer.
+
+Exemple :
+
+"En décembre 1944, des soldats africains qui venaient de survivre à la guerre ont été tués par ceux qu’ils servaient."
+
+Mise en contexte
+
+Présenter la situation historique.
+
+Montée de tension
+
+Décrire les événements qui conduisent au drame.
+
+Moment critique
+
+Le point de bascule dramatique.
+
+Conséquences
+
+Ce qui se passe après.
+
+Conclusion émotionnelle
+
+Une réflexion forte, mémorable.
+
+STYLE D'ÉCRITURE (IMPORTANT)
+
+Le texte doit :
+
+être écrit comme une narration orale
+utiliser des phrases courtes
+être simple et fluide
+éviter le langage académique
+éviter les citations longues
+éviter les listes
+utiliser un ton dramatique mais respectueux
+OPTIMISATION POUR TTS ELEVENLABS
+
+Le texte doit :
+
+éviter les abréviations
+éviter les symboles
+éviter les parenthèses complexes
+utiliser une ponctuation claire
+être facile à lire à voix haute
+contenir des pauses naturelles
+RÈGLES TECHNIQUES
+
+Chaque script doit être :
+
+un fichier texte séparé
+
+format :
+
+TXT
+
+encodage :
+
+UTF-8
+
+nom du fichier :
+
+script_01_thiaroye_ce_qui_s_est_vraiment_passe.txt
+script_02_thiaroye_les_survivants.txt
+script_03_thiaroye_pourquoi_les_tirailleurs_ont_ete_tues.txt
+script_04_thiaroye_la_verite_cachee_apres_la_guerre.txt
+
+TITRES DES VIDÉOS À PRODUIRE
+
+Script 1
+
+Ce qui s’est vraiment passé à Thiaroye
+
+Script 2
+
+Les survivants du massacre
+
+Script 3
+
+Pourquoi les tirailleurs ont été tués
+
+Script 4
+
+La vérité cachée après la guerre
+
+CONTRAINTES DE COHÉRENCE ENTRE LES SCRIPTS
+
+Les scripts doivent :
+
+former une série logique
+éviter les répétitions excessives
+raconter l’histoire de façon progressive
+garder le suspense
+maintenir l’intérêt du spectateur
+FORMAT DE SORTIE OBLIGATOIRE
+
+Créer exactement :
+
+4 fichiers texte séparés
+
+Pas :
+
+un seul document
+
+Pas :
+
+du Markdown
+
+Pas :
+
+du HTML
+
+Uniquement :
+
+texte brut
+
+TON NARRATIF
+
+Inspiré de :
+
+documentaires historiques
+storytelling dramatique
+chaînes YouTube éducatives
+
+Mais :
+
+accessible au grand public
+
+OBJECTIF FINAL
+
+Produire une série documentaire puissante sur le massacre de Thiaroye, adaptée à une narration YouTube, prête pour la synthèse vocale avec ElevenLabs, et optimisée pour maximiser la rétention et l’engagement des spectateurs.

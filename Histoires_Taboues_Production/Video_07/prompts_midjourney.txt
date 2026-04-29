@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 07
+Cameroun : la guerre secrète que personne n'enseigne
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up of a Cameroonian resistance fighter in dense tropical forest, determined defiant eyes, face partially hidden by vegetation, dramatic natural lighting, cracked black and white archival photograph --ar 16:9
+
+PROMPT 02
+wide aerial view of French military aircraft dropping napalm bombs on Bamiléké hillside villages, explosions and fire spreading, devastating war photography, black and white, heavy grain --ar 16:9
+
+PROMPT 03
+portrait of Ruben Um Nyobè in a suit, speaking at the United Nations podium, eloquent gesture, international diplomatic setting, formal portrait photography 1950s, black and white --ar 16:9
+
+PROMPT 04
+close-up of burning Cameroonian village after napalm bombing, flames consuming traditional huts, human silhouettes fleeing, war destruction photography, black and white, dramatic fire light --ar 16:9
+
+PROMPT 05
+wide establishing shot of the Bamiléké highlands in Cameroon, rolling green hills and dense vegetation, beautiful landscape hiding terrible war, atmospheric landscape photography, black and white --ar 16:9
+
+PROMPT 06
+portrait of Pierre Messmer as Haut-Commissaire, in colonial dress, authoritarian bearing, government office in Yaoundé, official portrait photography, black and white --ar 16:9
+
+PROMPT 07
+extreme close-up of barbed wire surrounding a regroupement camp in Cameroon, watchtower silhouette in background, concentration camp atmosphere, black and white, harsh lighting --ar 16:9
+
+PROMPT 08
+wide shot of displaced Cameroonian civilians being herded into a regroupment camp, long lines of families carrying belongings, military escorts, documentary photography, black and white --ar 16:9
+
+PROMPT 09
+close-up of a glass of wine on a restaurant table in Geneva, subtle poison being added, the assassination of Moumié, thriller noir composition, cinematic lighting, black and white --ar 16:9
+
+PROMPT 10
+portrait of Félix-Roland Moumié, young charismatic Cameroonian leader, passionate expression, political rally setting, 1950s portrait photography, black and white --ar 16:9
+
+PROMPT 11
+extreme close-up of a French SDECE agent's hand dropping thallium poison into a glass, extreme macro detail, criminal documentary style, harsh spotlight, black and white --ar 16:9
+
+PROMPT 12
+wide shot of French paratroopers descending from aircraft over Cameroonian landscape, military parachute operation, colonial warfare, vintage military photograph, black and white --ar 16:9
+
+PROMPT 13
+portrait of Ernest Ouandié standing defiant before his execution, hands bound, head held high, crowd forced to watch behind barriers, powerful martyrdom image, black and white --ar 16:9
+
+PROMPT 14
+close-up of a French military operations map of Cameroon with zones marked for ratissage, tactical planning document, military cartography, lamplight, black and white --ar 16:9
+
+PROMPT 15
+extreme close-up of UPC party banner with the crab symbol, tattered and torn, lying in mud after a raid, symbol of crushed hopes, still life, black and white --ar 16:9
+
+PROMPT 16
+wide shot of Ahmadou Ahidjo being installed as first president of Cameroon, French officials beside him, independence ceremony, political photography, black and white, ironic celebration --ar 16:9
+
+PROMPT 17
+close-up of a Bamiléké woman holding her burned child, devastating maternal grief, napalm victim, extreme emotional realism, documentary photography, black and white --ar 16:9
+
+PROMPT 18
+portrait of a French officer in the Cameroonian bush, interrogation scene implied, hardened military face, tropical setting, war correspondent photography, black and white --ar 16:9
+
+PROMPT 19
+wide panoramic view of charred hillsides in Bamiléké country after napalm bombing, blackened earth and destroyed vegetation, environmental devastation, aerial photography, black and white --ar 16:9
+
+PROMPT 20
+extreme close-up of the cover of the book Kamerun by Deltombe, Domergue and Tatsitsa, the book that revealed the war, held by reading hands, documentary still life, black and white --ar 16:9
+
+PROMPT 21
+close-up of Um Nyobè speaking at the UN General Assembly, microphone and nameplate visible, historic moment of African advocacy, institutional photography, black and white --ar 16:9
+
+PROMPT 22
+wide shot of the dense equatorial forest of Sanaga-Maritime where Um Nyobè was hunted and killed, impenetrable vegetation, dappled light, nature as witness, black and white --ar 16:9
+
+PROMPT 23
+portrait of a young Cameroonian student today discovering the UPC history for the first time, shock and emotion on face, book or computer screen visible, contemporary documentary photography in black and white --ar 16:9
+
+PROMPT 24
+close-up of a French military helicopter over tropical canopy, counter-insurgency operation, Vietnam-style warfare in Africa, military aviation photography, black and white --ar 16:9
+
+PROMPT 25
+extreme close-up of hands in chains, Cameroonian political prisoner, harsh prison lighting, institutional violence, emotional realism, black and white --ar 16:9
+
+PROMPT 26
+wide shot of Jacques Foccart in shadow at a desk in Paris, architect of Françafrique, secretive political power, noir political photography, dramatic shadows, black and white --ar 16:9
+
+PROMPT 27
+close-up of a Cameroonian independence day celebration poster, hopeful imagery contrasting with the violent reality, propaganda art photography, black and white --ar 16:9
+
+PROMPT 28
+portrait of an elderly Bamiléké survivor, weathered face carrying decades of suppressed memory, sitting in a village setting, powerful portrait photography, black and white, natural light --ar 16:9
+
+PROMPT 29
+wide shot of an empty space in a French history textbook where the Cameroon war should be, blank pages representing erasure, conceptual documentary photography, black and white --ar 16:9
+
+PROMPT 30
+final image, a candle burning in darkness for the unknown victims of the Cameroon war, tens of thousands unnamed, powerful memorial composition, single flame against absolute black, no text --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 07
+=================================================================

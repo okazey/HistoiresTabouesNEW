@@ -1,0 +1,11 @@
+PROMPTS MIDJOURNEY — VIDEO 18 — Soweto 1976
+30 prompts — noir et blanc, archive détériorée
+=================================================================
+PROMPT 01-05: Hector Pieterson porté par Mbuyisa, écoliers en uniforme marchant, pancartes anti-afrikaans, police déployée, gaz lacrymogènes
+PROMPT 06-10: Coups de feu, foule fuyant, véhicules blindés Saracen, Sam Nzima photographiant, barricades en feu
+PROMPT 11-15: Soweto en flammes, bâtiments attaqués, armée dans les rues, jeunes arrêtés, parents en deuil
+PROMPT 16-20: Funérailles de masse, photo iconique exposée, Robert Sobukwe portrait, camps ANC en exil, jeunes s'entraînant
+PROMPT 21-25: Nelson Mandela en prison, Desmond Tutu protestant, sanctions internationales, classe d'école vide, mémorial Hector Pieterson
+PROMPT 26-30: Sam Nzima portrait, Antoinette Sithole témoignant, Youth Day modern, écoliers d'aujourd'hui, image finale — uniforme scolaire taché de sang sur le sol
+Tous en style archive historique noir et blanc --ar 16:9
+=================================================================

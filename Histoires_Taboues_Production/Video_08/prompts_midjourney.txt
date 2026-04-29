@@ -1,0 +1,70 @@
+PROMPTS MIDJOURNEY — VIDEO 08
+Ruben Um Nyobè : l'homme que la France a fait disparaître
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of Ruben Um Nyobè, Cameroonian intellectual in his 40s, glasses, kind but determined eyes, wearing a simple shirt, cracked black and white archival photograph, dramatic soft lighting --ar 16:9
+PROMPT 02
+wide shot of the United Nations General Assembly hall in the 1950s, an African man at the podium speaking to the world, historic diplomatic moment, institutional photography, black and white --ar 16:9
+PROMPT 03
+close-up of Um Nyobè's hands gesturing while speaking, eloquent movement, microphone visible, UN setting, detail photography, black and white, soft focus background --ar 16:9
+PROMPT 04
+wide establishing shot of dense equatorial forest in Sanaga-Maritime Cameroon, dark canopy barely letting light through, the hiding place of a fugitive leader, atmospheric landscape, black and white --ar 16:9
+PROMPT 05
+portrait of Um Nyobè in the forest maquis, wearing simple civilian clothes, seated on the ground writing by lantern light, clandestine intellectual at work, documentary photography, black and white --ar 16:9
+PROMPT 06
+close-up of a handwritten UPC tract being passed between hands in a village, clandestine political communication, intimate detail, available light, documentary photography, black and white --ar 16:9
+PROMPT 07
+extreme close-up of a French military patrol moving through dense jungle, soldiers with rifles, tension and sweat, hunting a man, war photography, black and white, heavy grain --ar 16:9
+PROMPT 08
+wide shot of a Cameroonian village at night, quiet houses, a lantern burning in one window, the community that protected Um Nyobè, atmospheric nocturnal photography, black and white --ar 16:9
+PROMPT 09
+portrait of Colonel Lamberton studying intelligence reports at a field desk, hard military face, tactical maps visible, counter-insurgency commander, military photography, black and white --ar 16:9
+PROMPT 10
+dramatic close-up of a traitor's eyes in shadow, looking sideways, guilt and calculation, anonymous face representing betrayal, noir portrait, black and white, extreme chiaroscuro --ar 16:9
+PROMPT 11
+wide shot of soldiers discovering a forest camp, abandoned cooking fire still smoking, Um Nyobè just escaped, near-miss moment, military field photography, black and white --ar 16:9
+PROMPT 12
+extreme close-up of Um Nyobè's body lying on the forest floor after assassination, respectful distant framing, morning light filtering through trees, devastating stillness, black and white --ar 16:9
+PROMPT 13
+wide shot of villagers being forced to view a body displayed by French soldiers, grief-stricken faces, military intimidation scene, documentary photography, black and white, heavy emotional weight --ar 16:9
+PROMPT 14
+close-up of an unmarked grave in the forest, simple earth mound, no headstone, the hidden resting place, haunting simplicity, landscape photography, black and white --ar 16:9
+PROMPT 15
+portrait of Mongo Beti the Cameroonian writer, holding his banned book, intellectual defiance, Paris apartment setting, literary portrait, black and white --ar 16:9
+PROMPT 16
+extreme close-up of the cover of "Main basse sur le Cameroun" with INTERDIT stamp across it, censored literature, dramatic lighting on the book cover, still life, black and white --ar 16:9
+PROMPT 17
+wide shot of an empty Cameroonian school classroom, chalkboard with no mention of UPC or Um Nyobè, the absence as evidence of erasure, institutional photography, black and white --ar 16:9
+PROMPT 18
+close-up of an elderly Cameroonian man whispering the name Um Nyobè to a child, transmission of forbidden memory, intimate family moment, natural light, documentary photography, black and white --ar 16:9
+PROMPT 19
+portrait of Ahmadou Ahidjo at his presidential inauguration, French officials beside him, the installed leader, political ceremony photography, black and white --ar 16:9
+PROMPT 20
+extreme close-up of a UPC membership card, tattered and hidden, personal relic of resistance, still life documentation, dramatic spotlight, black and white --ar 16:9
+PROMPT 21
+wide aerial view of the Sanaga-Maritime region, vast forest and river, the land that sheltered and then lost Um Nyobè, panoramic landscape, black and white --ar 16:9
+PROMPT 22
+close-up of the statue of Um Nyobè erected in Douala in 2010, bronze figure with raised hand, modern memorial surrounded by urban life, contemporary photography in black and white --ar 16:9
+PROMPT 23
+portrait of a modern young Cameroonian activist discovering Um Nyobè's speeches online, illuminated by computer screen, awakening moment, contemporary documentary, black and white --ar 16:9
+PROMPT 24
+extreme close-up of pages from Um Nyobè's speeches at the UN, typed text in French, eloquent arguments for independence, archival document photography, black and white --ar 16:9
+PROMPT 25
+wide shot of the UPC founding meeting in Douala 1948, group of men around a table, historic political moment, reconstructed historical photograph, black and white --ar 16:9
+PROMPT 26
+close-up of French colonial administrative building in Yaoundé, imposing white architecture, symbol of the power that hunted Um Nyobè, architectural photography, black and white --ar 16:9
+PROMPT 27
+portrait of a Sanaga-Maritime elder at Um Nyobè's grave site today, paying respects, traditional white clothing, deep reverence, pilgrimage photography, black and white --ar 16:9
+PROMPT 28
+extreme close-up of a map with Um Nyobè's movements marked, dotted lines through the forest showing three years of flight, military intelligence document, black and white --ar 16:9
+PROMPT 29
+wide shot comparing the lush forest of Sanaga-Maritime with a bare page from a French history book, nature's memory vs institutional erasure, conceptual diptych, black and white --ar 16:9
+PROMPT 30
+final image, single spotlight illuminating Um Nyobè's face emerging from total darkness, resurrection of memory, extreme portrait, the disappeared man becoming visible again, black and white, no text --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 08
+=================================================================

@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 02
+Thiaroye 1944 : Ce qui s'est vraiment passé
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up of an African tirailleur's face frozen in terror at the moment of attack, mouth open in a silent scream, dramatic harsh lighting from explosions, cracked black and white archival photograph, deep grain texture, cinematic horror, no text --ar 16:9
+
+PROMPT 02
+wide shot of a military camp at pre-dawn, dark silhouettes of armored vehicles positioned around the perimeter, ominous fog, red signal flare in the sky casting harsh light, vintage war photography, heavily damaged black and white print --ar 16:9
+
+PROMPT 03
+M8 Greyhound armored car advancing through dust and smoke, headlights cutting through morning fog, military camp barracks visible in background, menacing low angle, war documentary photography, black and white, heavy grain --ar 16:9
+
+PROMPT 04
+overhead view of destroyed military barracks, bullet holes covering the walls, scattered personal belongings on the ground, morning light filtering through dust clouds, forensic documentary style, black and white archival photograph --ar 16:9
+
+PROMPT 05
+extreme close-up of bullet impacts in a wooden barracks wall, splinters and holes, light streaming through the damage, shallow depth of field, evidence photography style, black and white, clinical realism --ar 16:9
+
+PROMPT 06
+portrait of General Marcel Dagnan in full military dress, stern authoritarian expression, standing before a map of Senegal, dark office lighting, dramatic shadows on face, vintage official military photograph, black and white --ar 16:9
+
+PROMPT 07
+African soldiers lying flat on the ground in a military camp, covering their heads with their arms, dust and debris flying, chaotic motion blur, vintage war photography, heavily damaged black and white print with scratches --ar 16:9
+
+PROMPT 08
+close-up of military boots marching in formation on sandy ground at dawn, African camp visible in background through dust, low angle shot, ominous atmosphere, black and white vintage military photograph --ar 16:9
+
+PROMPT 09
+extreme close-up of a French colonial officer's hand signing an execution order document, fountain pen on official paper with military stamps, dramatic desk lamp lighting, black and white, archival document photography --ar 16:9
+
+PROMPT 10
+wide panoramic shot of Thiaroye camp the morning after the massacre, smoke still rising, barracks destroyed, eerie silence captured in stillness, desolate landscape, damaged black and white photograph with water stains and tears --ar 16:9
+
+PROMPT 11
+portrait of an African tirailleur in torn civilian clothes, bewildered expression, bandaged wounds visible, standing in the ruins of the camp, morning light, war correspondent photography style, black and white --ar 16:9
+
+PROMPT 12
+close-up of scattered French colonial currency notes on blood-stained sandy ground, the ironic cause of the massacre, shallow depth of field, dramatic side lighting, black and white still life, cracked vintage print --ar 16:9
+
+PROMPT 13
+row of African prisoners with hands bound, being led away by armed French soldiers, heads bowed in defeat, dusty path between military buildings, deep perspective composition, black and white archival photograph --ar 16:9
+
+PROMPT 14
+extreme close-up of a military identification document stamped MUTIN in red ink, surrounded by other official papers on a desk, institutional lighting, documentation photography, black and white with slight sepia --ar 16:9
+
+PROMPT 15
+interior of a military tribunal courtroom, wooden bench, French officers in uniform sitting as judges, empty defendant area with a single wooden chair, oppressive low ceiling, harsh overhead lighting, black and white --ar 16:9
+
+PROMPT 16
+wide shot of military trucks driving away from the camp at dawn, covered cargo beds suggesting bodies being transported, dusty road through Senegalese landscape, haunting composition, vintage black and white, heavy deterioration --ar 16:9
+
+PROMPT 17
+extreme close-up of an old military register with pages visibly torn out, gaps in the numbered entries, archival research setting with magnifying glass, historian's desk, dramatic focused lighting, black and white --ar 16:9
+
+PROMPT 18
+portrait of historian Armelle Mabon holding documents in an archive vault, determined expression, surrounded by shelves of military files, academic documentary photography, black and white, soft institutional lighting --ar 16:9
+
+PROMPT 19
+aerial view of the Thiaroye-sur-Mer area near Dakar, sandy terrain with possible unmarked burial sites, paths worn by decades of visitors paying respects, drone photography style converted to black and white --ar 16:9
+
+PROMPT 20
+close-up of a tirailleur's personal effects, a worn leather wallet containing a family photograph and military papers, laid out on a table as evidence, forensic documentation style, black and white, neutral lighting --ar 16:9
+
+PROMPT 21
+extreme close-up of machine gun ammunition belt feeding into a heavy weapon, metallic gleam, mechanical detail, threatening industrial close-up, military hardware photography, black and white, sharp focus --ar 16:9
+
+PROMPT 22
+wide shot of 1600 African soldiers assembled in a camp yard during the day before the massacre, dense crowd of men, tension visible in body language, vintage overhead photograph, black and white, historical realism --ar 16:9
+
+PROMPT 23
+portrait of Pierre Cournarie, Governor General of French West Africa, seated at an ornate colonial desk, calculating expression, colonial administrative office with African artifacts, formal portrait photography, black and white --ar 16:9
+
+PROMPT 24
+close-up of hands gripping a barbed wire fence from inside, African soldier trying to escape, knuckles white with effort, barracks burning in background, desperate emotional moment, black and white war photography --ar 16:9
+
+PROMPT 25
+extreme close-up of a single bullet embedded in a wooden beam, surrounded by splintered wood, harsh directional lighting creating dramatic shadow, evidence of violence, macro photography style, black and white --ar 16:9
+
+PROMPT 26
+wide establishing shot of the Thiaroye military cemetery today, white tombstones in rows, Senegalese flag at half-mast, somber cloudy sky, memorial photography, black and white, respectful documentary tone --ar 16:9
+
+PROMPT 27
+split screen composition showing the same location at Thiaroye in 1944 and today, barracks then versus memorial now, time passage effect, crack running through the center of the image, black and white --ar 16:9
+
+PROMPT 28
+close-up of a French military medal lying in sand, Croix de Guerre, half-buried, abandoned and forgotten, metaphor for broken promises, cinematic still life, black and white, morning light --ar 16:9
+
+PROMPT 29
+portrait of a modern Senegalese elder placing flowers at the Thiaroye memorial, dignified grief, traditional white robes, memorial wall with names behind him, contemporary documentary photography in black and white --ar 16:9
+
+PROMPT 30
+final image, darkness gradually revealing the number 191 carved or painted on a concrete wall, stark spotlight illumination, memorial art style, the true death toll emerging from shadow, powerful minimalist composition, black and white --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 02
+=================================================================

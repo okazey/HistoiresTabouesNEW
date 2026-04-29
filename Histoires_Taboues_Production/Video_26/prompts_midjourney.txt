@@ -1,0 +1,17 @@
+PROMPTS MIDJOURNEY — VIDEO 26 — Héritage traite / Réparations
+30 prompts — noir et blanc --ar 16:9
+=================================================================
+PROMPT 01-10: Flotte française devant Haïti 1825, ordonnance royale dette, coffre-fort francs-or, Haïti pauvreté vs Paris richesse, document abolition UK 1833, chèque £20M propriétaires esclaves, contribuable britannique descendant esclave, CARICOM réunion réparations, Ta-Nehisi Coates portrait, Walter Rodney livre
+PROMPT 11-20: Port Nantes mémorial, Gorée porte du non-retour, plantation sucre abandonnée, carte monde flux richesse Afrique→Europe, FMI Banque mondiale Afrique, mine africaine multinationale, ségrégation raciale USA, bidonville caribéen, parlement français loi Taubira, université africaine moderne
+PROMPT 21-30: Descendants esclaves dignité, manifestation réparations, enfants africains école, Toussaint Louverture portrait, chaîne brisée symbole, globe terrestre éclairé Afrique, bibliothèque histoires cachées, tous les visages des 26 vidéos en mosaïque, micro ouvert scène vide, image finale — lever de soleil sur l'Atlantique, entre l'Afrique et les Amériques
+Tous noir et blanc sauf image finale en couleur --ar 16:9
+=================================================================
+
+MÉTADONNÉES — VIDEO 26
+TITRE: L'Héritage de la Traite : Ce Que Le Monde DOIT à l'Afrique (La Question Interdite)
+DESCRIPTION: Haïti a payé la France pendant 122 ans pour avoir aboli l'esclavage. Le Royaume-Uni a indemnisé les esclavagistes, pas les esclaves. Et quand on parle de réparations pour l'Afrique, on dit que c'est "impossible". Vraiment ?
+#HistoiresTaboues #TraiteNégrière #Réparations #Haïti #Esclavage #HistoireCachée #Saison1
+TAGS: réparations esclavage, dette haïti france, indemnisation esclavagistes, CARICOM réparations, ta-nehisi coates, walter rodney, loi taubira, héritage traite négrière, justice réparatrice, afrique dette coloniale
+MOT-CLÉ PRINCIPAL: réparations esclavage traite négrière afrique
+PROMESSE DE CLIC: Haïti a payé la France 122 ans pour avoir aboli l'esclavage. Le UK a indemnisé les esclavagistes, pas les esclaves. La question qui dérange : le monde doit-il des réparations ?
+=================================================================

@@ -1,0 +1,23 @@
+PROMPTS MIDJOURNEY — VIDEO 16
+La guerre du Biafra : les enfants oubliés de la famine
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up of a Biafran child with kwashiorkor, enormous pleading eyes, swollen belly, thin limbs, the defining image of the crisis, cracked black and white archival photograph --ar 16:9
+PROMPT 02
+wide shot of a Biafran refugee camp, thousands of displaced families, makeshift shelters, overwhelming scale of suffering, documentary photography, black and white --ar 16:9
+PROMPT 03
+close-up of a mother breastfeeding a malnourished baby, no milk left, desperation and love, intimate humanitarian portrait, black and white --ar 16:9
+PROMPT 04
+portrait of Don McCullin with camera, the photographer who showed the world, compassion fatigue in his eyes, documentary portrait, black and white --ar 16:9
+PROMPT 05
+wide shot of a cargo aircraft landing at night on a makeshift Biafran airstrip, humanitarian airlift, dangerous mercy mission, aviation documentary, black and white --ar 16:9
+PROMPT 06-15
+[Variations: children in hospital, food distribution, Nigerian blockade checkpoint, MiG fighters, Red Cross plane shot down, Bernard Kouchner young doctor, TV viewers watching, protest marches London, Shell oil operations, international diplomacy failure — black and white --ar 16:9]
+PROMPT 16-25
+[Variations: empty plates, mass burial, Chinua Achebe portrait, Ojukwu surrender, Nigerian victory parade, Igbo refugees returning, modern IPOB movement, Niger Delta pollution, MSF founding, Don McCullin photographs exhibited — black and white --ar 16:9]
+PROMPT 26-30
+[Variations: memorial for unnamed children, modern Biafran remembrance, empty bowl next to oil barrel, field of crosses, final image — single child's face dissolving into light — black and white --ar 16:9]
+=================================================================
+FIN DES PROMPTS — VIDEO 16
+=================================================================

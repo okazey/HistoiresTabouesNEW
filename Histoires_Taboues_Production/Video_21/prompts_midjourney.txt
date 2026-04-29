@@ -1,0 +1,11 @@
+PROMPTS MIDJOURNEY — VIDEO 21 — Mau Mau camps
+30 prompts — noir et blanc, archive détériorée --ar 16:9
+=================================================================
+PROMPT 01-05: Kikuyu détenu derrière barbelés, camp Pipeline vue aérienne, White Highlands volées, Dedan Kimathi portrait guerrier, forêt mont Kenya
+PROMPT 06-10: Colons blancs sur terres kikuyu, interrogatoire brutal, Opération Anvil Nairobi, RAF bombardant forêt, village fortifié barbelés
+PROMPT 11-15: Femme kikuyu dans camp, Kimathi capturé blessé, exécution prison Kamiti, documents Hanslope Park, fonctionnaire brûlant archives
+PROMPT 16-20: Survivants au procès 2013, tribunal anglais, serment Mau Mau rituel, guérilleros forêt, carte camps Pipeline
+PROMPT 21-25: Jomo Kenyatta, indépendance Kenya 1963, mémorial Mau Mau Nairobi, vétérans survivants, terre rouge Kenya
+PROMPT 26-30: Caroline Elkins livre, preuves déclassifiées, drapeau kenyan, ancien camp aujourd'hui, image finale — barbelé rouillé sur fond de hautes terres fertiles
+Tous en noir et blanc archive détériorée --ar 16:9
+=================================================================

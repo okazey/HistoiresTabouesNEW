@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 05
+Sétif 1945 : combien de morts ont vraiment été cachés
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up of a young Algerian man's face with tears of rage, 1940s clothing, colonial street in background with smoke, cracked black and white archival photograph, intense emotional realism, cinematic lighting --ar 16:9
+
+PROMPT 02
+wide shot of a large peaceful demonstration in the streets of Sétif Algeria 1945, thousands of Algerian demonstrators carrying banners, French colonial architecture, vintage overhead photograph, black and white --ar 16:9
+
+PROMPT 03
+close-up of an Algerian flag being held aloft by young hands in a crowd, defiant gesture, other demonstrators visible behind, vintage documentary photography, black and white, grain texture --ar 16:9
+
+PROMPT 04
+dramatic moment of a gunshot, a young man falling forward while holding a flag, crowd scattering in panic, motion blur and chaos, war photography style, heavily damaged black and white print --ar 16:9
+
+PROMPT 05
+portrait of General Duval in military headquarters, stern cold expression, maps of Constantine region on wall behind, harsh overhead lighting, official military photograph, black and white --ar 16:9
+
+PROMPT 06
+wide aerial view of a French military aircraft bombing Algerian villages from above, smoke plumes rising from ground, aerial warfare photography style, black and white, dramatic clouds --ar 16:9
+
+PROMPT 07
+extreme close-up of the warship Duguay-Trouin firing its guns from the Mediterranean coast, massive gun barrels, sea spray, naval warfare photography, black and white, powerful composition --ar 16:9
+
+PROMPT 08
+wide panoramic shot of the Kherrata Gorges in Algeria, dramatic rocky landscape, village nestled in the valley below, beautiful but ominous, landscape photography, black and white --ar 16:9
+
+PROMPT 09
+close-up of armed European civilian militiamen in Guelma, shotguns and rifles, vengeful expressions, colonial street setting, vigilante mob photography, black and white, harsh natural light --ar 16:9
+
+PROMPT 10
+portrait of André Achiary, sous-préfet of Guelma, seated at his desk, bureaucratic face of evil, ordinary appearance masking extraordinary cruelty, official portrait photography, black and white --ar 16:9
+
+PROMPT 11
+extreme close-up of a lime kiln (four à chaux) at Héliopolis, industrial structure with chimney, smoke rising, dark industrial photography, ominous atmosphere, black and white, heavy grain --ar 16:9
+
+PROMPT 12
+wide shot of military trucks driving through Algerian countryside at dawn, covered cargo suggesting bodies being transported, dusty roads between olive groves, haunting composition, black and white --ar 16:9
+
+PROMPT 13
+close-up of European celebration in Paris on May 8 1945, joyful crowds waving flags, juxtaposed with the knowledge of what happened in Algeria the same day, ironic vintage celebration photograph, black and white --ar 16:9
+
+PROMPT 14
+portrait of Kateb Yacine as a young man of 16, intense intellectual gaze, witness to the massacre that shaped his life, simple clothing, literary portrait style, black and white, soft lighting --ar 16:9
+
+PROMPT 15
+extreme close-up of a French official report stamped with the number 1500 (official death toll), pen crossing it out, the real numbers unknown, document closeup, dramatic lighting, black and white --ar 16:9
+
+PROMPT 16
+wide shot of Algerian villagers fleeing through countryside as smoke rises behind them, women carrying children, men running, refugee crisis photography, black and white, dramatic movement --ar 16:9
+
+PROMPT 17
+close-up of an Algerian woman in traditional white haïk covering her face in grief, only her devastated eyes visible, portrait of anonymous suffering, extreme emotional realism, black and white --ar 16:9
+
+PROMPT 18
+portrait of Ferhat Abbas in a suit and tie, moderate Algerian political leader, thoughtful expression, formal studio portrait, 1940s style, black and white --ar 16:9
+
+PROMPT 19
+wide establishing shot of the city of Sétif in 1945, colonial French architecture, mosque minarets, the central square where the demonstration began, calm before the storm, vintage postcard style, black and white --ar 16:9
+
+PROMPT 20
+extreme close-up of a mass grave site in Algerian soil, earth freshly disturbed, a single shoe visible at the edge, forensic documentation style, deeply disturbing, black and white --ar 16:9
+
+PROMPT 21
+close-up of a young Algerian scout in uniform, the movement that organized the demonstration, earnest youthful face, Sétif street in background, vintage portrait photography, black and white --ar 16:9
+
+PROMPT 22
+dramatic composition of French soldiers lined up firing at a wall where shadows of victims are visible, execution scene, extreme tension, war photography, black and white, heavy grain --ar 16:9
+
+PROMPT 23
+portrait of General Tubert head of the failed investigation commission, frustrated expression, holding suppressed documents, institutional setting, black and white photography --ar 16:9
+
+PROMPT 24
+wide shot of the Mediterranean Sea viewed from the Algerian coast near Kherrata, warship visible in the distance, peaceful water contrasting with violence, cinematic landscape, black and white --ar 16:9
+
+PROMPT 25
+extreme close-up of a 1945 newspaper headline in French about the "troubles" in Algeria, euphemistic language, colonial press perspective, yellowed paper texture, period typography, black and white --ar 16:9
+
+PROMPT 26
+close-up of a modern memorial monument in Sétif, inscription honoring the victims of May 8 1945, flowers placed at the base, respectful memorial photography, black and white --ar 16:9
+
+PROMPT 27
+portrait of Messali Hadj, Algerian nationalist leader, charismatic expression, political authority, wearing fez and suit, formal political portrait, 1940s style, black and white --ar 16:9
+
+PROMPT 28
+wide atmospheric shot of olive groves in the Constantinois region, peaceful landscape hiding buried history, morning mist, hauntingly beautiful, landscape photography, black and white --ar 16:9
+
+PROMPT 29
+split screen showing Paris celebrating on May 8 1945 on the left and Sétif burning on the right, same day different realities, powerful diptych composition, black and white --ar 16:9
+
+PROMPT 30
+final image, a field of unmarked crosses or stones in Algerian soil, representing the uncounted dead, vast and overwhelming, aerial perspective, memorial photography, black and white, no text --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 05
+=================================================================

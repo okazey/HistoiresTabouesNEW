@@ -1,0 +1,70 @@
+PROMPTS MIDJOURNEY — VIDEO 09
+Qui a vraiment tué Thomas Sankara
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of Thomas Sankara, young African leader in military beret, warm charismatic smile turning serious, piercing intelligent eyes, cracked black and white archival photograph, dramatic lighting --ar 16:9
+PROMPT 02
+wide shot of the Conseil de l'Entente building in Ouagadougou, modest government building, afternoon sun, ordinary exterior hiding an assassination site, architectural documentary, black and white --ar 16:9
+PROMPT 03
+dramatic close-up of bullet holes in a wall, blood splatter patterns, forensic evidence of the massacre, harsh clinical lighting, crime scene documentation, black and white --ar 16:9
+PROMPT 04
+portrait of Blaise Compaoré in military uniform, cold calculating expression, the betrayer, dark background, formal military portrait, black and white, heavy shadow --ar 16:9
+PROMPT 05
+extreme close-up of two hands clasped in friendship, then one pulling away, symbolic betrayal composition, dramatic side lighting, conceptual photography, black and white --ar 16:9
+PROMPT 06
+wide shot of Sankara walking toward the camera with hands raised, his last moments, afternoon light, courageous final gesture, reconstructed historical moment, black and white --ar 16:9
+PROMPT 07
+close-up of a death certificate stamped "mort naturelle" for a man killed by bullets, absurd bureaucratic lie, document photography, dramatic spotlight, black and white --ar 16:9
+PROMPT 08
+portrait of Mariam Sankara holding a photograph of her husband, decades of grief and determination in her eyes, dignified widow, portrait photography, black and white --ar 16:9
+PROMPT 09
+wide establishing shot of the Élysée Palace in Paris at night, lights on in the Africa office, suggesting complicity from above, architectural noir, black and white --ar 16:9
+PROMPT 10
+portrait of Jacques Foccart in shadow, architect of Françafrique, only half his face visible, sinister political power, noir portrait, black and white --ar 16:9
+PROMPT 11
+close-up of a web of red strings connecting photographs on a conspiracy board, Compaoré, France, Libya, Ivory Coast all connected, investigation documentary style, black and white --ar 16:9
+PROMPT 12
+extreme close-up of a military radio transmitting orders, the moment the assassination command was given, technical military detail, tense atmosphere, black and white --ar 16:9
+PROMPT 13
+wide shot of a hasty burial at Dagnoën cemetery Ouagadougou, military men digging at night, unmarked grave, no ceremony, shameful secrecy, documentary photography, black and white --ar 16:9
+PROMPT 14
+portrait of Félix Houphouët-Boigny president of Côte d'Ivoire, elderly statesman, shrewd expression, luxurious presidential office, official portrait, black and white --ar 16:9
+PROMPT 15
+close-up of Mouammar Kadhafi's face, ambiguous expression, ally or betrayer, dramatic lighting creating dual shadows, portrait photography, black and white --ar 16:9
+PROMPT 16
+extreme close-up of DNA testing laboratory equipment analyzing Sankara's remains, 2015 exhumation, forensic science, clinical lighting, contemporary documentation in black and white --ar 16:9
+PROMPT 17
+wide shot of the Ouagadougou military tribunal during the 2022 trial, judges, lawyers, packed courtroom, historic justice moment, courtroom photography, black and white --ar 16:9
+PROMPT 18
+close-up of the verdict document with COUPABLE and PERPÉTUITÉ visible, judicial conclusion, dramatic document photography, black and white --ar 16:9
+PROMPT 19
+portrait of Hyacinthe Kafando, the commando leader, shadowy figure, wanted fugitive, blurred photo suggesting someone always running, black and white --ar 16:9
+PROMPT 20
+wide panoramic view of Ouagadougou in 1987, modest African capital, the city where a revolution and an assassination happened, vintage cityscape, black and white --ar 16:9
+PROMPT 21
+extreme close-up of Sankara's iconic red beret, lying on the ground, symbol of a revolution cut short, dramatic spotlight, powerful still life, black and white --ar 16:9
+PROMPT 22
+close-up of a locked archive vault door marked DGSE - CONFIDENTIEL, the French secrets about Sankara's death, institutional secrecy, dramatic lighting, black and white --ar 16:9
+PROMPT 23
+wide shot of October 2014 insurrection in Ouagadougou, massive crowds in the streets, Compaoré's regime falling, revolutionary energy, contemporary documentary in black and white --ar 16:9
+PROMPT 24
+portrait of Sankara and Compaoré together as young officers, smiling friendship that would end in murder, vintage military friendship photo, black and white, bittersweet --ar 16:9
+PROMPT 25
+extreme close-up of hands digging in earth at Dagnoën cemetery during 2015 exhumation, archaeological precision, emotional gravity, documentary photography, black and white --ar 16:9
+PROMPT 26
+close-up of Sankara's widow Mariam at the 2022 trial, tears and relief, decades of waiting for justice, powerful emotional portrait, courtroom setting, black and white --ar 16:9
+PROMPT 27
+wide shot of Compaoré's mansion in Abidjan Côte d'Ivoire, comfortable exile for a convicted murderer, ironic luxury, architectural photography, black and white --ar 16:9
+PROMPT 28
+portrait of Gilbert Diendéré in the dock, former general now convicted, fall from power, courtroom portrait, harsh institutional lighting, black and white --ar 16:9
+PROMPT 29
+extreme close-up of a young Burkinabè wearing a Sankara t-shirt at a rally, the icon that refuses to die, contemporary street photography in black and white --ar 16:9
+PROMPT 30
+final image, Sankara's face projected onto the wall of the Conseil de l'Entente where he was killed, memorial light installation, ghost of history, powerful atmospheric composition, black and white --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 09
+=================================================================

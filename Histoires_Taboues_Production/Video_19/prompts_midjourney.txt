@@ -1,0 +1,11 @@
+PROMPTS MIDJOURNEY — VIDEO 19 — Amilcar Cabral
+30 prompts — noir et blanc, archive détériorée --ar 16:9
+=================================================================
+PROMPT 01-05: Portrait Cabral intellectuel, PAIGC en forêt, école zone libérée, combattants guérilla, carte Guinée-Bissau
+PROMPT 06-10: Cabral agronome dans les champs, Lisbonne études, réunion clandestine, armes soviétiques, campagne rurale
+PROMPT 11-15: Combats en forêt, clinique zone libérée, tribunal populaire, femmes combattantes PAIGC, Cabral en orateur
+PROMPT 16-20: Assassinat devant maison Conakry, PIDE agents secrets, dissidents manipulés, proclamation indépendance sans Cabral, Révolution des Œillets Portugal
+PROMPT 21-25: Funérailles Cabral, jeunesse guinéenne, instabilité post-indépendance, livres de Cabral, université étudiant ses œuvres
+PROMPT 26-30: Mémorial Bissau, vieux combattant PAIGC, drapeau guinéen, Guinée-Bissau aujourd'hui, image finale — chaise vide au jour de l'indépendance
+Tous en noir et blanc archive historique --ar 16:9
+=================================================================

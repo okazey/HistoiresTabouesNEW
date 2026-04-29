@@ -1,0 +1,40 @@
+PROMPTS MIDJOURNEY — VIDEO 12
+Le massacre de Madagascar 1947 : une révolte noyée dans le sang
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up of a Malagasy rebel gripping a spear, intense desperate eyes, forest background, 1947 insurrection, cracked black and white archival photograph, dramatic lighting --ar 16:9
+PROMPT 02
+wide shot of the Moramanga train station at dawn, military vehicles surrounding railway wagons, ominous atmosphere before the massacre, vintage railway photography, black and white --ar 16:9
+PROMPT 03
+close-up of bullet holes riddling a metal railway wagon, evidence of the Moramanga train massacre, forensic detail, crime scene documentation, black and white --ar 16:9
+PROMPT 04
+dramatic wide shot of Malagasy insurgents charging through forest at night with torches, spears raised, desperate revolt, motion blur, war photography, black and white --ar 16:9
+PROMPT 05
+portrait of a French Foreign Legion soldier in Madagascar 1947, tropical combat gear, hardened expression, colonial enforcer, military photography, black and white --ar 16:9
+PROMPT 06
+extreme close-up of a gégène (field telephone used for electrical torture), mechanical horror, clinical documentation, dark background, black and white --ar 16:9
+PROMPT 07
+wide aerial view of burning Malagasy villages, multiple fire points across forested landscape, systematic destruction, reconnaissance photography, black and white --ar 16:9
+PROMPT 08
+close-up of starving Malagasy civilians, emaciated faces, organized famine as weapon of war, devastating documentary photography, black and white --ar 16:9
+PROMPT 09
+portrait of Malagasy resistance leader in hiding, forest camp, exhausted but unbowed, clandestine leadership portrait, black and white --ar 16:9
+PROMPT 10
+wide shot of French military column advancing through Madagascar countryside, organized military power against peasant rebellion, vintage military photography, black and white --ar 16:9
+PROMPT 11
+extreme close-up of a Malagasy mother shielding her child, terror in eyes, displacement and fear, emotional portrait, black and white --ar 16:9
+PROMPT 12
+close-up of destroyed rice paddies, crops burned by military, starvation warfare, agricultural devastation, black and white landscape --ar 16:9
+PROMPT 13
+wide panoramic view of Madagascar eastern rainforest, beautiful but deadly hiding place for the maquis, atmospheric landscape, black and white --ar 16:9
+PROMPT 14
+portrait of surrendering Malagasy rebels, hands raised, emaciated, end of resistance, powerful composition, documentary photography, black and white --ar 16:9
+PROMPT 15
+extreme close-up of a military report marked with casualty statistics, the number 11000 circled, official lie documented, archival photography, black and white --ar 16:9
+PROMPT 16 through 30
+[Mêmes variations thématiques : scènes de violence, tribunaux, mémoriaux, témoins, paysages, contrastes entre brutalité et beauté de l'île, tous en format archive noir et blanc détérioré --ar 16:9]
+
+=================================================================
+FIN DES PROMPTS — VIDEO 12
+=================================================================

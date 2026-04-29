@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 06
+Le massacre de Sétif : l'Algérie que la France ne veut pas raconter
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up of an Algerian man's face screaming in pain, mouth wide open, dust and smoke around him, cracked black and white archival photograph, raw emotional intensity, cinematic war photography --ar 16:9
+
+PROMPT 02
+wide shot of French military columns advancing through Algerian countryside, trucks and armored vehicles on dirt roads, dust clouds, ratissage operation, vintage military photograph, black and white --ar 16:9
+
+PROMPT 09
+wide shot of a military truck driving throug
+PROMPT 03
+close-up of French military aircraft dropping bombs over Algerian mountain villages, explosions visible below, aerial warfare photography, dramatic sky, black and white, heavy grain --ar 16:9
+
+PROMPT 04
+extreme close-up of the barrel of a naval gun on the cruiser Duguay-Trouin, massive 155mm cannon aimed at the coast, menacing military hardware, naval photography, black and white --ar 16:9
+
+PROMPT 05
+wide panoramic view of the Kherrata Gorges with smoke rising from bombed villages, dramatic rocky landscape, river below, devastation in paradise, landscape photography, black and white --ar 16:9
+
+PROMPT 06
+portrait of André Achiary sous-préfet of Guelma at his desk, ordinary bureaucratic face, hands on official documents, the banality of evil, institutional portrait photography, black and white --ar 16:9
+
+PROMPT 07
+close-up of European settlers being handed rifles by a French official, grim determined faces, colonial street in Algeria, militia formation scene, documentary photography, black and white --ar 16:9
+
+PROMPT 08
+extreme close-up of a lime kiln interior glowing with intense heat, abstract industrial horror, the instrument of evidence destruction, dramatic fire lighting, black and white with orange undertones --ar 16:9
+h the night on an Algerian road, headlights cutting through darkness, covered cargo bed, ominous purpose, noir cinematography, black and white --ar 16:9
+
+PROMPT 10
+close-up of Algerian women in white haïks wailing at the edge of a ravine, communal grief, landscape of loss, powerful female suffering, documentary photography, black and white --ar 16:9
+
+PROMPT 11
+portrait of General Tubert arriving in Algeria with his investigation commission, determined expression quickly fading to frustration, airport or port setting, official photography, black and white --ar 16:9
+
+PROMPT 12
+extreme close-up of a locked filing cabinet with CLASSIFIÉ stamp, archives representing hidden truth, dramatic spotlight, institutional darkness, photography of bureaucratic secrecy, black and white --ar 16:9
+
+PROMPT 13
+wide shot of the cruiser Duguay-Trouin in the Mediterranean firing its guns at the Algerian coast, massive warship, smoke from the guns, naval bombardment, vintage maritime military photography, black and white --ar 16:9
+
+PROMPT 14
+close-up of a destroyed Algerian douar after bombing, rubble and broken walls, personal effects scattered, a child's shoe in the debris, aftermath photography, black and white, devastating detail --ar 16:9
+
+PROMPT 15
+portrait of a young Algerian man who would become a FLN leader, determined jaw set, fire in eyes, the future shaped by Sétif, youth portrait photography 1940s style, black and white --ar 16:9
+
+PROMPT 16
+wide establishing shot of the city of Guelma in 1945, French colonial architecture, quiet streets that hide terrible secrets, atmospheric morning fog, vintage city photography, black and white --ar 16:9
+
+PROMPT 17
+extreme close-up of a European settler's face contorted with rage, holding a shotgun, militia member during the Guelma massacres, harsh directional lighting, disturbing portrait, black and white --ar 16:9
+
+PROMPT 18
+close-up of body outlines in dusty earth, evidence of execution site, forensic documentation style, stark sunlight creating harsh shadows, deeply disturbing, black and white --ar 16:9
+
+PROMPT 19
+wide shot of the Algerian countryside with multiple smoke columns rising from different villages simultaneously, showing the scale of the bombardment, aerial reconnaissance photography style, black and white --ar 16:9
+
+PROMPT 20
+portrait of Charles de Gaulle in 1945, stern face, complicit in the cover-up, formal governmental portrait, heavy shadow on one side of face symbolizing hidden truth, black and white --ar 16:9
+
+PROMPT 21
+close-up of an Algerian elder pointing at a map showing massacre sites, educational moment, documenting oral history, contemporary documentary photography in black and white --ar 16:9
+
+PROMPT 22
+extreme close-up of a November 1 1954 FLN declaration document, the direct consequence of Sétif, typed text with revolutionary urgency, document photography, black and white --ar 16:9
+
+PROMPT 23
+wide shot of a modern commemoration ceremony at the Sétif memorial, Algerian flags, officials and civilians gathered, solemn atmosphere, contemporary event photography in black and white --ar 16:9
+
+PROMPT 24
+close-up of a French history textbook open to a page about May 8 1945, showing only the European victory with no mention of Algeria, symbolic absence, documentation photography, black and white --ar 16:9
+
+PROMPT 25
+portrait of Krim Belkacem as a young man, one of the FLN founders radicalized by 1945, sharp intelligent eyes, future revolutionary leader, vintage portrait, black and white --ar 16:9
+
+PROMPT 26
+extreme close-up of cracked earth in an Algerian field where mass graves may lie, the land keeping its secrets, abstract landscape, archaeological suggestion, black and white --ar 16:9
+
+PROMPT 27
+wide shot of Algerian soldiers who fought for France in WWII returning home, wearing medals they earned in Italy and France, proud but betrayed, vintage military photograph, black and white --ar 16:9
+
+PROMPT 28
+close-up of a two-sided calendar showing May 8 1945, one side showing liberation celebrations, the other showing massacre, visual metaphor of dual history, graphic design approach, black and white --ar 16:9
+
+PROMPT 29
+portrait of Benjamin Stora, French historian of Algeria, surrounded by archives and books, the academic who helped break the silence, scholarly portrait photography, black and white --ar 16:9
+
+PROMPT 30
+final image, vast empty landscape of the Constantinois at dusk, alone and silent, the ghosts of the uncounted dead hovering in the atmosphere, cinematic desolation, high contrast black and white, no text --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 06
+=================================================================

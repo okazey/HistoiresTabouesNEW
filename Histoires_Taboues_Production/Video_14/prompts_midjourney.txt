@@ -1,0 +1,23 @@
+PROMPTS MIDJOURNEY — VIDEO 14
+Patrice Lumumba : l'assassinat qui a changé l'Afrique
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up portrait of Patrice Lumumba as a young man, hopeful expression, suit and glasses, the future leader before power, vintage portrait photography, black and white --ar 16:9
+PROMPT 02
+wide shot of the Brussels Round Table 1960, Congolese and Belgian delegates negotiating independence, ornate conference room, political photography, black and white --ar 16:9
+PROMPT 03
+close-up of Lumumba's independence day speech, fist raised, passionate oratory, crowd electrified behind him, historic moment, black and white --ar 16:9
+PROMPT 04
+portrait of Lumumba being arrested, hands bound behind back, soldiers surrounding him, the famous photograph, documentary war photography, black and white --ar 16:9
+PROMPT 05
+wide establishing shot of the Shinkolobwe uranium mine in Congo, industrial landscape, the atomic resource that made Congo strategic, mining photography, black and white --ar 16:9
+PROMPT 06-15
+[Variations: Mobutu coup, UN peacekeepers, Katanga sécession, Belgian paratroopers, Congo River, Lumumba in prison, the airplane transfer, cold war tensions, CIA agents, mining operations — all black and white archival --ar 16:9]
+PROMPT 16-25
+[Variations: execution scene shadows, acid dissolution implied, protests across Africa, Mobutu's palace vs Congo poverty, Church Commission, Belgian parliament, tooth restitution ceremony, modern Kinshasa, DRC mining today — all black and white --ar 16:9]
+PROMPT 26-30
+[Variations: Lumumba's family, memorial sites, young Congolese learning history, contrast wealth/poverty, final image Lumumba's face emerging from darkness — all black and white archival --ar 16:9]
+=================================================================
+FIN DES PROMPTS — VIDEO 14
+=================================================================

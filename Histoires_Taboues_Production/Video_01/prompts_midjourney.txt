@@ -1,0 +1,99 @@
+PROMPTS MIDJOURNEY — VIDEO 01
+Les survivants de Thiaroye : pourquoi ils ont été réduits au silence
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of a West African tirailleur soldier, deep sorrow in his eyes, wearing a worn French military kepi, cracked black and white archival photograph, damaged film texture, cinematic lighting from the left, highly detailed facial features, emotional realism, no text, no logo --ar 16:9
+
+PROMPT 02
+group of African colonial soldiers standing in formation at a military camp, exhausted expressions, tattered French uniforms, barbed wire fence in background, foggy morning atmosphere, vintage damaged black and white photograph, grain texture, documentary realism --ar 16:9
+
+PROMPT 03
+wide shot of a desolate military transit camp in Senegal 1944, rows of basic barracks, African soldiers sitting on the ground waiting, dust and heat haze, old deteriorated photograph with torn edges, sepia tones fading to black and white, no text --ar 16:9
+
+PROMPT 04
+extreme close-up of an African soldier's hands gripping prison bars, knuckles scarred, dramatic side lighting, cracked glass negative effect, black and white archival photograph, deep shadows, emotional composition, cinematic realism --ar 16:9
+
+PROMPT 05
+portrait of a young Senegalese tirailleur in a Nazi prisoner of war camp, gaunt face, hollow eyes staring directly at camera, barbed wire and guard tower blurred in background, heavily damaged black and white photograph, water stains and scratches on the print --ar 16:9
+
+PROMPT 06
+French military officers in dress uniforms gathered around a table with documents, stern cold expressions, colonial office interior with maps of West Africa on the wall, dramatic chiaroscuro lighting, vintage black and white photograph, slight deterioration --ar 16:9
+
+PROMPT 07
+African soldiers crowded on the deck of a military transport ship crossing the Atlantic, exhausted faces, wearing civilian clothes instead of uniforms, ocean waves in background, old damaged photograph with creases and fading, cinematic wide angle --ar 16:9
+
+PROMPT 08
+extreme close-up of a tirailleur's face showing a single tear, weathered skin, deep lines of suffering, wearing a beret, dramatic Rembrandt lighting, damaged black and white archival print, cracked emulsion, intense emotional realism, no text --ar 16:9
+
+PROMPT 09
+wide shot of the Thiaroye military camp at dawn, mist rising from the ground, silhouettes of armored vehicles approaching in the distance, ominous atmosphere, vintage black and white photograph with heavy grain and deterioration --ar 16:9
+
+PROMPT 10
+close-up of spent bullet casings scattered on sandy ground, a torn French military cap lying among them, shallow depth of field, dramatic low-angle sunlight, black and white archival photograph style, scratched and faded --ar 16:9
+
+PROMPT 11
+portrait of an elderly African man in the 1980s, former tirailleur survivor, wrinkled face telling decades of silence, sitting in a simple room, natural window light, documentary photography style, black and white, slight film grain --ar 16:9
+
+PROMPT 12
+overhead aerial view of a mass grave site in sandy terrain near Dakar, unmarked ground, a single wilted flower placed on the earth, haunting emptiness, black and white damaged photograph, torn corners, historical archive texture --ar 16:9
+
+PROMPT 13
+African tirailleur standing at attention in full French military dress uniform with medals, proud bearing, dignified expression, studio portrait style from the 1940s, formal pose, slightly damaged black and white photograph with foxing stains --ar 16:9
+
+PROMPT 14
+chaotic scene of soldiers running through a military camp at dawn, explosions and dust clouds in the background, blurred motion, panic and fear, vintage war photography style, heavily damaged black and white print, deep scratches --ar 16:9
+
+PROMPT 15
+extreme close-up of a French colonial military document stamped CONFIDENTIEL, partially redacted text, official seals, lying on a wooden desk under lamplight, black and white photograph, aged paper texture, coffee stains --ar 16:9
+
+PROMPT 16
+row of white military tombstones in a cemetery near Thiaroye Senegal, most with no names, golden hour light casting long shadows, solemn atmosphere, black and white photograph with slight sepia toning, vintage feel --ar 16:9
+
+PROMPT 17
+portrait of Sembène Ousmane directing a film on location, gesturing passionately, camera crew visible in background, 1980s documentary photography style, black and white, natural outdoor lighting, film grain texture --ar 16:9
+
+PROMPT 18
+African prisoners in chains being led by French military guards, heads bowed, walking through a dusty path, colonial military compound in background, deeply disturbing composition, vintage damaged black and white photograph --ar 16:9
+
+PROMPT 19
+close-up of a tirailleur's military identification tag lying on red-stained sand, shallow depth of field, dramatic lighting, black and white with slight warm undertone, cracked photo texture, emotional still life --ar 16:9
+
+PROMPT 20
+wide shot of French armored vehicles (automitrailleuses) positioned around a military camp perimeter, dawn light, menacing silhouettes, fog of war atmosphere, vintage military photograph, black and white, heavy grain and damage --ar 16:9
+
+PROMPT 21
+extreme close-up of an old man's eyes, African elder, tears welling up as he remembers, every wrinkle telling a story, extreme detail, black and white portrait photography, soft natural light, film texture --ar 16:9
+
+PROMPT 22
+a torn and faded photograph of a group of smiling African soldiers in French uniforms before the war, youthful faces full of hope, contrast with the knowledge of what came after, vintage 1930s photography style, warm tones fading --ar 16:9
+
+PROMPT 23
+empty courtroom with a military tribunal bench, harsh overhead lighting, an empty defendant's chair, chains visible, oppressive atmosphere, black and white archival photograph, institutional coldness --ar 16:9
+
+PROMPT 24
+close-up of hands writing a letter by candlelight, African soldier's hands, careful handwriting on rough paper, intimate personal moment, dramatic warm lighting contrasting with dark surroundings, black and white vintage photograph --ar 16:9
+
+PROMPT 25
+panoramic view of the beach near Thiaroye-sur-Mer Senegal, waves crashing on shore, a solitary figure standing looking at the ocean, contemplative mood, black and white photograph, wide cinematic composition, atmospheric fog --ar 16:9
+
+PROMPT 26
+extreme close-up of a French military medal (Croix de Guerre) lying broken on the ground, symbolism of betrayal, shallow depth of field, dramatic side lighting, black and white, cracked vintage photograph texture --ar 16:9
+
+PROMPT 27
+portrait of a woman in traditional West African dress, wife of a tirailleur, grief-stricken expression, holding a faded photograph of her husband, natural outdoor lighting in a Senegalese village, black and white, emotional realism --ar 16:9
+
+PROMPT 28
+wide angle shot of protesters in modern Dakar holding photographs of Thiaroye victims, passionate expressions, contemporary documentary photography style but converted to dramatic black and white, powerful composition --ar 16:9
+
+PROMPT 29
+split composition showing a young African soldier on the left in military uniform 1940 and an elderly survivor on the right in the 1990s, same person across time, connected by a crack in the photograph, black and white diptych style --ar 16:9
+
+PROMPT 30
+final image, a single candle flame illuminating a framed black and white photograph of unnamed African soldiers, placed on bare earth, memorial atmosphere, extreme emotional weight, cinematic darkness surrounding the light, no text, no logo --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 01
+=================================================================

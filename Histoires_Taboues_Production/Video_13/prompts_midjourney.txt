@@ -1,0 +1,39 @@
+PROMPTS MIDJOURNEY — VIDEO 13
+La CIA et Lumumba : la vérité révélée des années plus tard
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+=================================================================
+PROMPT 01
+extreme close-up portrait of Patrice Lumumba, young Congolese leader with glasses, intense intelligent gaze, wearing suit and tie, cracked black and white archival photograph, dramatic lighting --ar 16:9
+PROMPT 02
+wide shot of CIA headquarters Langley Virginia, institutional modernist architecture, seat of covert power, aerial architectural photography, black and white --ar 16:9
+PROMPT 03
+close-up of a diplomatic pouch containing a vial of poison, toxine botulique for Lumumba, thriller prop composition, dramatic spotlight, black and white --ar 16:9
+PROMPT 04
+portrait of Allen Dulles CIA director, patrician face, pipe, the man who ordered the assassination, formal Washington portrait, black and white --ar 16:9
+PROMPT 05
+wide establishing shot of Léopoldville Congo 1960, colonial city on the Congo River, independence celebrations, vintage city photography, black and white --ar 16:9
+PROMPT 06
+extreme close-up of Lumumba giving his independence day speech, passionate gesture, defiant words, microphone visible, historic political moment, black and white --ar 16:9
+PROMPT 07
+portrait of King Baudouin of Belgium looking uncomfortable during Lumumba's speech, diplomatic humiliation, formal event photography, black and white --ar 16:9
+PROMPT 08
+close-up of Colonel Mobutu in military sunglasses, the CIA's chosen replacement, cold ambition, military portrait, black and white --ar 16:9
+PROMPT 09
+wide shot of Lumumba being arrested, hands bound, soldiers surrounding him, famous photograph recreation, documentary photography, black and white --ar 16:9
+PROMPT 10
+extreme close-up of Lumumba's face during captivity, beaten but unbowed, bruises visible, powerful emotional portrait, black and white --ar 16:9
+PROMPT 11
+close-up of a barrel of sulfuric acid, the instrument of final disappearance, industrial horror, dark clinical photography, black and white --ar 16:9
+PROMPT 12
+portrait of Gérard Soete years later, ordinary face of extraordinary evil, the man who dissolved a body, interview screenshot style, black and white --ar 16:9
+PROMPT 13
+wide shot of US Senate hearing room during Church Commission 1975, senators reviewing CIA assassination files, institutional accountability, political photography, black and white --ar 16:9
+PROMPT 14
+close-up of declassified CIA cables about Lumumba with ELIMINATE text highlighted, the smoking gun documents, archival evidence, black and white --ar 16:9
+PROMPT 15
+extreme close-up of a single human tooth in a velvet box, Lumumba's tooth returned by Belgium in 2022, all that remains, museum still life, black and white --ar 16:9
+PROMPT 16-30
+[Variations: Katanga mining, Belgian colonial officers, UN peacekeepers, Congo River, Mobutu's rise, Cold War maps, Church Commission documents, Lumumba family mourning, modern Congolese memorial, mining operations, all black and white archival style --ar 16:9]
+=================================================================
+FIN DES PROMPTS — VIDEO 13
+=================================================================

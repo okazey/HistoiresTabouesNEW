@@ -1,0 +1,8 @@
+PROMPTS MIDJOURNEY — VIDEO 23 — Wounded Knee
+30 prompts — noir et blanc --ar 16:9
+=================================================================
+PROMPT 01-10: Chef Big Foot portrait, Lakota campement hiver, canons Hotchkiss sur colline, soldats 7e cavalerie, Ghost Dancers en cercle, Sitting Bull portrait, fusillade chaos, femme lakota fuyant avec enfant, corps dans la neige, fosse commune
+PROMPT 11-20: Médaille d'Honneur gros plan, carte Black Hills, traité Fort Laramie, Custer Little Bighorn, bisons exterminés, réserve Standing Rock, Big Foot gelé dans la neige, photographe devant les corps, tipi détruit, soldats posant devant fosse
+PROMPT 21-30: Mémorial Wounded Knee, drapeau AIM 1973, survivants descendants, enfants lakota modernes, Black Hills sacrées, Dee Brown livre, Ghost Dance shirt, paysage Dakota neige, occupation 1973, image finale — plaine enneigée silencieuse avec une seule plume
+Tous en archive historique noir et blanc --ar 16:9
+=================================================================

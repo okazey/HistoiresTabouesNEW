@@ -1,0 +1,70 @@
+PROMPTS MIDJOURNEY — VIDEO 10
+Thomas Sankara : pourquoi il dérangeait le monde
+30 prompts — Style : archive historique noir et blanc, photo détériorée
+
+=================================================================
+
+PROMPT 01
+extreme close-up portrait of Thomas Sankara smiling warmly, revolutionary beret, kind eyes full of vision, charismatic African leader, cracked black and white archival photograph, beautiful lighting --ar 16:9
+PROMPT 02
+wide shot of Sankara riding a bicycle through Ouagadougou streets, simple clothing, greeting citizens, presidential humility, vintage documentary photography, black and white --ar 16:9
+PROMPT 03
+close-up of a Renault 5 car parked next to a row of Mercedes-Benz at a government building, the contrast of integrity, automotive still life, ironic composition, black and white --ar 16:9
+PROMPT 04
+wide panoramic view of millions of newly planted trees across Burkina Faso landscape, reforestation achievement, green belt pushing back the desert, aerial landscape photography, black and white --ar 16:9
+PROMPT 05
+extreme close-up of Sankara playing guitar, eyes closed, musician-president, intimate creative moment, warm natural lighting, portrait photography, black and white --ar 16:9
+PROMPT 06
+wide shot of a massive vaccination campaign in rural Burkina Faso, medical workers vaccinating children in a village, organized efficiency, documentary photography, black and white --ar 16:9
+PROMPT 07
+portrait of Thomas Sankara at the OAU podium in Addis Ababa 1987, powerful oratory gesture, electric atmosphere, historic speech moment, political photography, black and white --ar 16:9
+PROMPT 08
+extreme close-up of Sankara's mouth speaking the words about debt, intensity and conviction, microphone visible, powerful political moment, black and white --ar 16:9
+PROMPT 09
+wide shot of Burkinabè women in a classroom, liberation through education, bright engaged faces, the revolution of women's rights, documentary photography, black and white --ar 16:9
+PROMPT 10
+close-up of construction workers building schools and roads in Burkina Faso, local materials, community effort, development without debt, documentary photography, black and white --ar 16:9
+PROMPT 11
+portrait of a Burkinabè woman in a position of governmental authority, confident bearing, revolutionary empowerment, formal office setting, portrait photography, black and white --ar 16:9
+PROMPT 12
+extreme close-up of Sankara's modest possessions laid out: guitar, bicycle, simple watch, few books, the inventory of an incorruptible leader, still life documentation, black and white --ar 16:9
+PROMPT 13
+wide shot of African leaders at an OAU summit, luxury suits and watches, Sankara in simple military uniform, visual contrast of values, group political photography, black and white --ar 16:9
+PROMPT 14
+close-up of a World Bank/IMF document with structural adjustment conditions, the system Sankara fought against, bureaucratic oppression, document photography, black and white --ar 16:9
+PROMPT 15
+portrait of François Mitterrand looking uncomfortable during a meeting with Sankara, diplomatic tension, formal bilateral setting, political photography, black and white --ar 16:9
+PROMPT 16
+wide shot of Burkina Faso farmers working redistributed land, families tilling their own fields for the first time, agricultural revolution, documentary photography, black and white --ar 16:9
+PROMPT 17
+extreme close-up of a young African child being vaccinated, hope in small gesture, medical progress, close-up documentary, black and white --ar 16:9
+PROMPT 18
+close-up of Sankara's simple military uniform with captain's insignia, not a president's regalia, symbolic humility, detail photography, black and white --ar 16:9
+PROMPT 19
+wide establishing shot of modest presidential residence in Ouagadougou, simple building, no palace, no luxury, architectural documentation, black and white --ar 16:9
+PROMPT 20
+portrait of Jerry Rawlings president of Ghana, friend and ally of Sankara, military bearing, solidarity portrait, black and white --ar 16:9
+PROMPT 21
+extreme close-up of handwritten text of Sankara's debt speech, the words that may have killed him, manuscript documentation, dramatic focused lighting, black and white --ar 16:9
+PROMPT 22
+wide shot of a modern African city with massive Sankara mural on a building wall, his legacy in street art, contemporary urban photography in black and white --ar 16:9
+PROMPT 23
+close-up of young Africans wearing Sankara t-shirts at a rally, the icon that transcends generations, contemporary social movement photography, black and white --ar 16:9
+PROMPT 24
+portrait of an elderly Burkinabè man crying while holding a photograph of Sankara, personal mourning that never ends, emotional portrait photography, black and white --ar 16:9
+PROMPT 25
+extreme close-up of a globe showing Africa with debt numbers overlaid, Sankara's warning come true, conceptual economic photography, black and white --ar 16:9
+PROMPT 26
+wide shot of Sankara's grave in Ouagadougou with flowers and visitors, modern pilgrimage site, memorial photography, black and white --ar 16:9
+PROMPT 27
+close-up of a tree planted during Sankara's reforestation program, now fully grown 37 years later, living legacy, nature photography, black and white --ar 16:9
+PROMPT 28
+portrait comparison of Sankara's spartan office vs a typical African dictator's luxurious palace, split screen, contrasting values, architectural diptych, black and white --ar 16:9
+PROMPT 29
+extreme close-up of Che Guevara and Sankara portraits side by side, revolutionary twins across continents, iconic dual portrait, black and white --ar 16:9
+PROMPT 30
+final image, Sankara's silhouette against a sunrise over the Sahel, arms raised, eternal hope, cinematic landscape composition, powerful backlit figure, black and white --ar 16:9
+
+=================================================================
+FIN DES PROMPTS — VIDEO 10
+=================================================================
